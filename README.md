@@ -1,0 +1,1 @@
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/kertsada-cyber-crime/tiny-maze-golf/rank.svg)![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/kertsada-cyber-crime/tiny-maze-golf/reward.svg)<https://make.fun>
